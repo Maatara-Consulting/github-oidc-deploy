@@ -1,0 +1,9 @@
+{
+  "name": "github-oidc-deploy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dry-run": "node scripts/dry-run-deploy.mjs"
+  }
+}
